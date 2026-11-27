@@ -59,6 +59,12 @@ img {
     height: auto;
 }
 
+
+svg {
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
 p {
     font-size: 18px;
 }
