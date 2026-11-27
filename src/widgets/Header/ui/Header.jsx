@@ -1,7 +1,7 @@
 import { useState } from "react"
-import callImg from "@/shared/assets/icons/call.png"
-import logoImg from "@/shared/assets/icons/Logo.png"
-import cartImg from "@/shared/assets/icons/cart.png"
+import callImg from "@/shared/assets/icons/phone-outgoing.svg"
+import logoImg from "@/shared/assets/icons/logo.svg"
+import cartImg from "@/shared/assets/icons/shopping-bag-plus.svg"
 import styles from "./Header.module.css"
 
 const Header = () => {
@@ -20,10 +20,6 @@ const Header = () => {
     <header className={styles.header}>
             <div className={styles.fullLogo}>
                 <img src={logoImg} alt="logo" className={styles.headerImgLogo}/>
-                <div className={styles.nameCompanyWrapper}>
-                    <h1 className={styles.highLightText}>ИванСтрой</h1>
-                    <h4 className={styles.highLightText}>Магазин отделочных материалов</h4>
-                </div>
             </div>
             <ul className={styles.nav}>
                 <li className={styles.navItem}>
@@ -38,10 +34,43 @@ const Header = () => {
                 <li className={styles.navItem}>
                     <a href="#addresses">Адреса магазинов</a>
                 </li>
-                <img src={cartImg} alt="cart" className={styles.headerImg}/>
+                <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="icon icon-tabler icons-tabler-outline icon-tabler-shopping-bag-plus"
+                    className={styles.headerImg}
+                >
+                    <path d="M12.5 21h-3.926a3 3 0 0 1 -2.965 -2.544l-1.255 -8.152a2 2 0 0 1 1.977 -2.304h11.339a2 2 0 0 1 1.977 2.304l-.263 1.708" />
+                    <path d="M16 19h6" />
+                    <path d="M19 16v6" />
+                    <path d="M9 11v-5a3 3 0 0 1 6 0v5" />
+                </svg>
             </ul>
             <div className={styles.connectionWrapper}>
-                <img src={callImg} alt="call" className={styles.headerImg}/>
+                <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="icon icon-tabler icons-tabler-outline icon-tabler-phone-outgoing"
+                    className={styles.headerImg}
+                >
+                    <path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2c-8.072 -.49 -14.51 -6.928 -15 -15a2 2 0 0 1 2 -2" />
+                    <path d="M15 5h6" />
+                    <path d="M18.5 7.5l2.5 -2.5l-2.5 -2.5" />
+                </svg>
                 <h3 className={styles.highLightText}>+7-905-011-8279</h3>
             </div>
 

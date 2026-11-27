@@ -13,15 +13,32 @@
 .header {
     max-width: var(--layout-max);
     margin: 10px auto 0;
-    padding-inline: 10px;
+    padding-inline: 20px;
     display: flex;
     justify-content: space-between;
     align-items: center;
+    border-bottom: 1px solid var(--color-secondary);
+}
+
+.headerImgLogo {
+    margin-bottom: 10px;
+}
+
+.headerImg {
+    stroke: var(--color-coffee);
+}
+.headerImg:hover {
+    stroke: var(--color-accent);
+}
+
+.overlay {
+    display: none;
 }
 
 .highLightText {
-    color: var(--color-accent) !important;
+    color: var(--color-coffee) !important;
     white-space: nowrap;
+    font-size: 18px;
 }
 
 /* --- Логотип --- */
@@ -57,6 +74,7 @@
     justify-content: space-between;
     align-items: center;
     flex-shrink: 0;
+    gap: 5px;
 }
 
 /* --- Мобильные элементы: на десктопе скрыты --- */
@@ -77,22 +95,19 @@
 /* ========== TABLET ========== */
 
 @media (max-width: 1079px) {
-    .header h1 { font-size: 24px; }
-    .header h3 { font-size: 12px; }
-    .header h4 { font-size: 10px; }
 
-    .nav > div {
+    .navItem > a {
         font-size: 12px;
     }
 
     .headerImg {
-        width: 15px;
-        height: 15px;
+        width: 20px;
+        height: 20px;
     }
 
     .headerImgLogo {
-        width: 30px;
-        height: 30px;
+        width: 80px;
+        height: 80px;
     }
 }
 
@@ -107,8 +122,12 @@
 
 
     .headerImgLogo {
-        width: 40px;
-        height: 40px;
+        width: 120px;
+        height: 100px;
+        margin-bottom: 0;
+    }
+    .header {
+        border: none;
     }
 
     /* --- Бургер --- */
@@ -122,6 +141,7 @@
         background: none;
         border: none;
         cursor: pointer;
+        margin-right: 10px;
     }
 
     .burgerMenu span {

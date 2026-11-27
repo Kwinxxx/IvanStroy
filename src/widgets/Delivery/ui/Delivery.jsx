@@ -1,10 +1,10 @@
 
 import styles from './Delivery.module.css'
 
-import homeImg from '@/shared/assets/icons/home.png'
-import geoImg from '@/shared/assets/icons/geo.png'
-import globalImg from '@/shared/assets/icons/global.png'
-import carImg from '@/shared/assets/icons/car.png'
+import homeImg from '@/shared/assets/icons/building-community.svg'
+import wareHouseImg from '@/shared/assets/icons/building-warehouse.svg'
+import mapImg from '@/shared/assets/icons/map-2.svg'
+import truckImg from '@/shared/assets/icons/truck-delivery.svg'
 
 const Delivery = () => {
 
@@ -18,13 +18,13 @@ const Delivery = () => {
     {
         id: "region",
         title: "Доставка по Нижегородской области",
-        icon: homeImg,
+        icon: wareHouseImg,
         text: <p>1-5 рабочих дней, стоимость рассчитывается индивидуально.</p>,
     },
     {
         id: "russia",
         title: "Доставка по России",
-        icon: globalImg,
+        icon: mapImg,
         wide: true,
         text: (
             <>
@@ -47,7 +47,7 @@ const Delivery = () => {
     {
         id: "flat",
         title: "Доставка в квартиру",
-        icon: geoImg,
+        icon: wareHouseImg,
         text: (
             <p>
                 По-умолчанию мы доставляем товар только до подъезда. Дополнительные услуги грузчика обговариваются
@@ -58,7 +58,7 @@ const Delivery = () => {
     {
         id: "pickup",
         title: "Самовывоз (бесплатно)",
-        icon: carImg,
+        icon: truckImg,
         text: (
             <p>
                 1-3 рабочих дня, после подтверждения оператором резервирования товара на складе.
