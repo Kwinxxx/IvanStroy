@@ -162,21 +162,25 @@
 }
 
 
-.breadCrumbWrapper:hover {
-    font-weight: 600;
-    cursor: pointer;
-     > svg {
+@media (hover: hover) {
+    .breadCrumbWrapper:hover,
+    .linkAllItemsWrapper:hover {
+        font-weight: 600;
+        cursor: pointer;
+    }
+
+    .breadCrumbWrapper:hover > svg,
+    .linkAllItemsWrapper:hover > svg {
         animation: rightMove 0.4s forwards cubic-bezier(0.22, 1, 0.36, 1);
     }
 }
 
-.linkAllItemsWrapper:hover {
-    font-weight: 600;
-    cursor: pointer;
-     > svg {
-        animation: rightMove 0.4s forwards cubic-bezier(0.22, 1, 0.36, 1);
-    }
+.breadCrumbWrapper:active > svg,
+.linkAllItemsWrapper:active > svg {
+    animation: none !important;
+    transform: translateX(0);
 }
+
 
 @keyframes rightMove {
     0% {

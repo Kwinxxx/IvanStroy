@@ -24,5 +24,6 @@
     .container {
         min-width: var(--container-mobile);
         gap: 20px;
+        padding-inline: 20px;
     }
 }
