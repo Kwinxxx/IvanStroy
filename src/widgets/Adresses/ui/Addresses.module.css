@@ -23,6 +23,7 @@
     justify-content: space-between;
     background-color: var(--color-secondary-light);
     padding: 24px;
+    border-radius: var(--radius-accent);
 }
 
 .name {

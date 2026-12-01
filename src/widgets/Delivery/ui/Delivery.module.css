@@ -150,7 +150,7 @@
 
 
     .grid {
-        grid-template-columns: 1fr;
+        grid-template-columns: repeat(2, 1fr);
     }
 
     .delivery {
@@ -163,6 +163,8 @@
 
     .cardWide {
         grid-row: auto;
+        grid-area: 3 / 1 / 3 / 3;
+
     }
 
     .checkWrapper > svg {
