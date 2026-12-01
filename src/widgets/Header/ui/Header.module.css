@@ -12,8 +12,8 @@
 
 .header {
     max-width: var(--layout-max);
-    margin: 10px auto 0;
     padding-inline: 20px;
+    margin-inline: auto;
     display: flex;
     justify-content: space-between;
     align-items: center;
