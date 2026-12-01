@@ -3,47 +3,89 @@
 .delivery {
     max-width: var(--content-max);
     margin: 0 auto;
+    background-color: var(--color-secondary-light);
+    padding: 40px;
+    border-radius: var(--radius-accent);
+}
+
+.delivery > h1 {
+    margin-bottom: 20px;
 }
 
 .grid {
     display: grid;
     grid-template-columns: 1fr 1fr 1.2fr;
-    gap: 20px;
+    gap: 30px;
 }
 
 .card {
     display: flex;
     flex-direction: column;
-    align-items: center;
-    justify-content: space-between;
-    gap: 20px;
-    padding: 20px;
-    text-align: center;
+    gap: 15px;
+    padding: 30px;
     background-color: var(--color-white);
-    border: var(--border-accent);
-    border-radius: var(--radius-accent);
+    border: var(--color-secondary) 1px solid;
+    border-radius: var(--radius-small);
+}
+
+.card > h3 {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--color-coffee);
+}
+
+.iconImg {
+    background-color: var(--color-secondary);
+    padding: 5px;
+    border-radius: var(--radius-small);
+    height: 60px;
+    width: 60px;
+}
+
+.iconImg > svg {
+    width: 100%;
+    height: 100%;
+}
+
+.reverseIconImg {
+    background-color: var(--color-white);
+}
+
+.checkWrapper {
+    display: flex;
+    gap: 10px;
+
+    > svg {
+        height: 24px;
+        width: 24px;
+    }
+
+    > p {
+        width: 89%;
+    }
 }
 
 .cardWide {
     grid-row: span 2;
+    background-color: var(--color-secondary);
 }
 
-.title {
-    font-size: 24px;
-    font-weight: 700;
-}
-
-.icon {
-    width: 120px;
-    height: 120px;
-    object-fit: contain;
+.prePay {
+    background-color: var(--color-white);
+    border-radius: var(--radius-small);
+    padding: 15px;
+    padding: 15px;
 }
 
 .text {
-    line-height: 1.4;
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
 
     > p + p {
-        margin-top: 14px;
+        margin-top: 16px;
+        font-weight: 400;
     }
 }
 
@@ -64,11 +106,32 @@
 
     .card {
         padding: 14px;
+
+        > h3 {
+            font-size: 16px;
+        }
     }
 
-    .title {
-        font-size: 18px;
+    .checkWrapper {
+        > p {
+            font-size: 12px;
+        }
+
+        > svg {
+            width: 18px;
+            height: 18p;
+        }
     }
+
+    .iconImg {
+        width: 40px;
+        height: 40px;
+    }
+
+    .prePay {
+        font-size: 12px;
+    }
+
 
     .icon {
         width: 90px;
@@ -84,15 +147,26 @@
 /* ========== MOBILE ========== */
 
 @media (max-width: 767px) {
-    .delivery {
-        margin-inline: 30px;
-    }
+
 
     .grid {
         grid-template-columns: 1fr;
     }
 
+    .delivery {
+        padding: 15px;
+    }
+
+    .delivery > h1 {
+        font-size: 24px;
+    }
+
     .cardWide {
         grid-row: auto;
+    }
+
+    .checkWrapper > svg {
+        width: 20px;
+        height: 20px;
     }
 }

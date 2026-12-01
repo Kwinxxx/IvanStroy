@@ -120,6 +120,7 @@
 @media (max-width: 767px) {
     .heroSection {
         margin-top: 20px;
+
     }
 
     .infoWrapper {
@@ -130,11 +131,13 @@
     .slideCard h3 { font-size: 12px; }
     .slideCard {
         flex-direction: column;
+        justify-content: space-between;
     }
     .slideImg {
         border-radius: 0;
         border-top-left-radius: 20px;
         border-top-right-radius: 20px;
+        max-height: 200px;
     }
 
     .customPagination {
