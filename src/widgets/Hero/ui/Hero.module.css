@@ -65,12 +65,12 @@
 }
 
 
-.customPagination {
+.heroSection .customPagination {
     position: absolute;
     top: 412px;
-    left: 935px;
+    left: 870px;
     z-index: 10;
-    width: 100px;
+    width: auto;
     height: auto;
     display: flex;
     gap: 10px;
@@ -79,7 +79,7 @@
 }
 
 .customPagination :global(.swiper-pagination-bullet) {
-    width: 50px;
+    width: 42px;
     height: 5px;
     border-radius: 3px;
     background: var(--color-accent);
@@ -89,6 +89,7 @@
     justify-content: center;
     cursor: pointer;
     transition: all 0.3s ease;
+    bottom: auto;
 }
 
 .customPagination :global(.swiper-pagination-bullet-active) {
@@ -102,18 +103,18 @@
     .slideCard h1 { font-size: 30px; }
     .slideCard h3 { font-size: 18px; }
     .slideCrumb {font-size: 18px; }
-    .customPagination {
+    .heroSection .customPagination {
         top: 389px;
-        left: 676px;
+        left: 610px;
     }
 }
 
 @media (max-width: 1079px) {
     .slideCard h1 { font-size: 30px; }
     .slideCard h3 { font-size: 18px; }
-    .customPagination {
+    .heroSection .customPagination {
             top: 389px;
-            left: 616px;
+            left: 550px;
         }
 }
 
@@ -140,7 +141,7 @@
         max-height: 200px;
     }
 
-    .customPagination {
+    .heroSection .customPagination {
         display: none;
     }
 

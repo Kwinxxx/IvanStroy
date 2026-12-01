@@ -1,9 +1,9 @@
 import { useState } from "react";
 import { Swiper, SwiperSlide } from 'swiper/react';
 import { Pagination } from "swiper/modules";
-import styles from "./Hero.module.css"
 import 'swiper/css';
 import 'swiper/css/pagination';
+import styles from "./Hero.module.css"
 
 
 import img1 from '@/shared/assets/images/slider/image1.jpg';
