@@ -1,8 +1,8 @@
 import { useState } from "react"
-import callImg from "@/shared/assets/icons/phone-outgoing.svg"
 import logoImg from "@/shared/assets/icons/logo.svg"
-import cartImg from "@/shared/assets/icons/shopping-bag-plus.svg"
 import styles from "./Header.module.css"
+import  { NavLink } from 'react-router'
+import { ROUTES } from '@/shared/config/routes'
 
 const Header = () => {
 
@@ -19,11 +19,13 @@ const Header = () => {
     return (
     <header className={styles.header}>
             <div className={styles.fullLogo}>
-                <img src={logoImg} alt="logo" className={styles.headerImgLogo}/>
+                <NavLink to={ROUTES.HOME} end>
+                    <img src={logoImg} alt="logo" className={styles.headerImgLogo}/>
+                </NavLink>
             </div>
             <ul className={styles.nav}>
                 <li className={styles.navItem}>
-                    <a href="#">Каталог</a>
+                    <NavLink to={ROUTES.CATALOG}>Каталог</NavLink>
                 </li>
                 <li className={styles.navItem}>
                     <a href="#delivery">Оплата и доставка</a>
@@ -83,7 +85,7 @@ const Header = () => {
                 id="mobile-menu"
                 >
                 <nav className={styles.navMobile} onClick={closeMenu}>
-                    <a href="#">Каталог</a>
+                    <NavLink to={ROUTES.CATALOG}>Каталог</NavLink>
                     <a href="#delivery">Оплата и доставка</a>
                     <a href="#certificates">Сертификаты</a>
                     <a href="#addresses">Адреса магазинов</a>
