@@ -5,11 +5,13 @@
     display: flex;
     flex-direction: column;
     gap: 100px;
+    min-height: 100vh;
 }
 
 @media (max-width: 1279px) {
     .container {
         max-width: var(--container-laptop);
+        min-height: 100vh;
     }
 }
 
@@ -17,6 +19,7 @@
     .container {
         max-width: var(--container-tablet);
         gap: 80px;
+        min-height: 100vh;
     }
 }
 
@@ -25,5 +28,49 @@
         min-width: var(--container-mobile);
         gap: 20px;
         padding-inline: 20px;
+        min-height: 100vh;
+    }
+}
+
+.wide {
+    max-width: 1280px;
+    padding-inline: 40px;
+}
+
+@media (max-width: 1079px) {
+    .wide {
+        padding-inline: 32px;
+    }
+}
+
+@media (max-width: 768px) {
+    .wide {
+        padding-inline: 24px;
+    }
+}
+
+.container.page {
+    max-width: 1440px;
+    padding-inline: 80px;
+}
+
+@media (max-width: 1279px) {
+    .container.page {
+        max-width: 1279px;
+        padding-inline: 56px;
+    }
+}
+
+@media (max-width: 1079px) {
+    .container.page {
+        max-width: 1079px;
+        padding-inline: 40px;
+    }
+}
+
+@media (max-width: 768px) {
+    .container.page {
+        max-width: none;
+        padding-inline: 24px;
     }
 }

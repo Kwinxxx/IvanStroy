@@ -1,4 +1,3 @@
-/* ========== DESKTOP (база) ========== */
 
 .addresses {
     max-width: var(--content-max);
@@ -57,7 +56,6 @@
     border: 0;
 }
 
-/* ========== LAPTOP ========== */
 
 @media (max-width: 1279px) {
     .title {
@@ -69,7 +67,6 @@
     }
 }
 
-/* ========== TABLET ========== */
 
 @media (max-width: 1079px) {
     .title {
@@ -92,7 +89,6 @@
 
 }
 
-/* ========== MOBILE ========== */
 
 @media (max-width: 767px) {
     .list {

@@ -1,0 +1,216 @@
+.info {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 28px;
+    background-color: var(--color-white);
+    border: 1px solid var(--color-secondary);
+    border-radius: var(--radius-accent);
+}
+
+.manufacturer {
+    font-size: 18px;
+    color: var(--color-coffee);
+    font-weight: 500;
+}
+
+.manufacturerLabel {
+    color: var(--color-accent);
+    font-weight: 400;
+}
+
+.price {
+    font-size: 36px;
+    font-weight: 700;
+    color: var(--color-black);
+    line-height: 1.1;
+}
+
+.availability {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.availabilityDot {
+    display: block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: currentColor;
+}
+
+.availabilityInStock {
+    color: #4C741B;
+}
+
+.availabilityOutOfStock {
+    color: var(--color-accent);
+}
+
+.variants {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.variantsLabel {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--color-coffee);
+}
+
+.variantsList {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.variantBtn {
+    padding: 10px 16px;
+    border: 1px solid var(--color-secondary);
+    border-radius: var(--radius-small);
+    background-color: var(--color-white);
+    color: var(--color-coffee);
+    font-family: inherit;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+.variantBtn:hover {
+    border-color: var(--color-coffee);
+}
+
+.variantBtnActive {
+    background-color: var(--color-coffee);
+    border-color: var(--color-coffee);
+    color: var(--color-white);
+}
+
+.variantBtnOutOfStock {
+    opacity: 0.5;
+}
+
+.divider {
+    display: block;
+    height: 1px;
+    background-color: var(--color-secondary);
+    margin-block: 4px;
+}
+
+.deliveryTerms {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.deliveryRow {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) minmax(0, 1.35fr);
+    align-items: start;
+    gap: 12px;
+    font-size: 14px;
+    color: var(--color-coffee);
+}
+
+.deliveryIcon {
+    display: flex;
+    color: var(--color-coffee);
+
+    > svg {
+        width: 24px;
+        height: 24px;
+    }
+}
+
+.deliveryTitle {
+    font-weight: 500;
+}
+
+.deliveryDescription {
+    color: var(--color-accent);
+}
+
+@media (max-width: 1279px) {
+    .info {
+        padding: 24px;
+    }
+
+    .price {
+        font-size: 32px;
+    }
+}
+
+@media (max-width: 1079px) {
+    .info {
+        padding: 20px;
+        gap: 12px;
+    }
+
+    .manufacturer {
+        font-size: 16px;
+    }
+
+    .price {
+        font-size: 28px;
+    }
+
+    .deliveryRow {
+        font-size: 12px;
+        gap: 8px;
+    }
+
+    .deliveryIcon > svg {
+        width: 20px;
+        height: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .info {
+        padding: 14px;
+        gap: 10px;
+    }
+
+    .manufacturer {
+        font-size: 12px;
+    }
+
+    .price {
+        font-size: 22px;
+    }
+
+    .availability {
+        font-size: 12px;
+    }
+
+    .variantsLabel {
+        font-size: 12px;
+    }
+
+    .variantsList {
+        gap: 6px;
+    }
+
+    .variantBtn {
+        padding: 7px 10px;
+        font-size: 12px;
+    }
+
+    .deliveryTerms {
+        gap: 10px;
+    }
+
+    .deliveryRow {
+        font-size: 11px;
+        gap: 6px;
+    }
+
+    .deliveryIcon > svg {
+        width: 16px;
+        height: 16px;
+    }
+}

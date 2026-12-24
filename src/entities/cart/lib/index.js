@@ -1,0 +1,1 @@
+export { getItemsCountLabel } from './pluralize';

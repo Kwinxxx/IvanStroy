@@ -1,14 +1,4 @@
-/*
-  Брейкпоинты (desktop-first, значения прописаны числами, переменные в @media не работают)
-  desktop  — базовые стили (от 1440px)
-  laptop   — max-width: 1279px   сжатие шапки, чтобы всё помещалось до 1080px
-  tablet   — max-width: 1079px   шапка уменьшается
-  mobile   — max-width: 767px    бургер-меню
 
-  Слои (z-index): оверлей 10 < панель 11 < бургер 12
-*/
-
-/* ========== DESKTOP ========== */
 
 .header {
     max-width: var(--layout-max);
@@ -41,14 +31,12 @@
     font-size: 18px;
 }
 
-/* --- Логотип --- */
 .fullLogo {
     display: flex;
     align-items: center;
     gap: 10px;
 }
 
-/* --- Навигация --- */
 .nav {
     display: flex;
     align-items: center;
@@ -68,7 +56,6 @@
     }
 }
 
-/* --- Телефон --- */
 .connectionWrapper {
     display: flex;
     justify-content: space-between;
@@ -77,14 +64,35 @@
     gap: 5px;
 }
 
-/* --- Мобильные элементы: на десктопе скрыты --- */
+.cartLink {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 3px 9px 3px 7px;
+    border-radius: var(--radius-50);
+    background-color: #F3E8DF;
+    color: var(--color-accent);
+    transition: background-color 0.2s ease-in-out;
+}
+
+.cartLink:hover {
+    cursor: pointer;
+    background-color: var(--color-secondary);
+}
+
+.cartBadge {
+    color: var(--color-coffee);
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1;
+}
+
 .burgerMenu,
 .overlayBurger,
 .navMenuMobile {
     display: none;
 }
 
-/* ========== LAPTOP ========== */
 
 @media (max-width: 1279px) {
     .header h1 { font-size: 30px; }
@@ -92,7 +100,6 @@
     .header h4 { font-size: 12px; }
 }
 
-/* ========== TABLET ========== */
 
 @media (max-width: 1079px) {
 
@@ -111,7 +118,6 @@
     }
 }
 
-/* ========== MOBILE ========== */
 
 @media (max-width: 767px) {
     .nav,
@@ -130,7 +136,6 @@
         padding-inline: 10px;
     }
 
-    /* --- Бургер --- */
     .burgerMenu {
         display: block;
         position: relative;
@@ -167,7 +172,6 @@
         bottom: 0;
     }
 
-    /* Бургер → крестик */
     .burgerMenu.open span:nth-child(1) {
         top: 50%;
         transform: translateY(-50%) rotate(45deg);
@@ -182,7 +186,6 @@
         transform: translateY(50%) rotate(-45deg);
     }
 
-    /* --- Оверлей --- */
     .overlay {
         display: block;
         position: fixed;
@@ -199,7 +202,6 @@
         pointer-events: auto;
     }
 
-    /* --- Выдвижная панель --- */
     .navMenuMobile {
         display: block;
         position: fixed;

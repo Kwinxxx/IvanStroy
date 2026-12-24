@@ -1,0 +1,175 @@
+.admin {
+    padding: 40px 0 60px;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.title {
+    font-size: 36px;
+    font-weight: 700;
+    color: var(--color-black);
+}
+
+.auth {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.authStatus {
+    font-size: 13px;
+    color: var(--color-accent);
+}
+
+.loginCard {
+    max-width: 420px;
+    margin: 60px auto 0;
+    padding: 28px;
+    border: 1px solid var(--color-secondary);
+    border-radius: var(--radius-accent);
+    background-color: var(--color-white);
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 20px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.label {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--color-coffee);
+}
+
+.loginError {
+    padding: 10px 12px;
+    border-radius: var(--radius-small);
+    background-color: rgba(179, 38, 30, 0.08);
+    font-size: 13px;
+    color: #B3261E;
+}
+
+.input {
+    width: 220px;
+    padding: 10px 12px;
+    border: 1px solid var(--color-secondary);
+    border-radius: var(--radius-small);
+    background-color: var(--color-white);
+    color: var(--color-coffee);
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s ease-in-out;
+}
+
+.input:focus {
+    border-color: var(--color-coffee);
+}
+
+.primaryBtn,
+.secondaryBtn {
+    min-height: 40px;
+    padding: 8px 16px;
+    border-radius: var(--radius-small);
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
+}
+
+.primaryBtn {
+    border: none;
+    background-color: var(--color-coffee);
+    color: var(--color-white);
+}
+
+.primaryBtn:hover {
+    background-color: var(--color-accent);
+}
+
+.secondaryBtn {
+    border: 1px solid var(--color-secondary);
+    background-color: var(--color-white);
+    color: var(--color-coffee);
+}
+
+.secondaryBtn:hover {
+    border-color: var(--color-accent);
+}
+
+.primaryBtn:disabled,
+.secondaryBtn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.tabs {
+    display: flex;
+    gap: 8px;
+    margin-top: 28px;
+    border-bottom: 1px solid var(--color-secondary);
+}
+
+.tab {
+    padding: 12px 20px;
+    border: none;
+    border-bottom: 2px solid transparent;
+    background: none;
+    color: var(--color-accent);
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: color 0.2s ease-in-out, border-color 0.2s ease-in-out;
+}
+
+.tab:hover {
+    color: var(--color-coffee);
+}
+
+.tabActive {
+    color: var(--color-coffee);
+    border-bottom-color: var(--color-coffee);
+}
+
+@media (max-width: 768px) {
+    .admin {
+        padding: 20px 0 40px;
+    }
+
+    .title {
+        font-size: 26px;
+    }
+
+    .loginCard {
+        margin-top: 20px;
+        padding: 20px 16px;
+    }
+
+    .input {
+        width: 100%;
+        font-size: 16px;
+    }
+
+    .tab {
+        flex: 1;
+        padding: 10px 12px;
+        font-size: 14px;
+    }
+}

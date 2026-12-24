@@ -1,0 +1,101 @@
+.purchase {
+    display: flex;
+    align-items: stretch;
+    gap: 16px;
+}
+
+.quantity {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 4px;
+    min-width: 112px;
+    padding: 4px 8px;
+    border: 1px solid var(--color-secondary);
+    border-radius: var(--radius-small);
+    background-color: var(--color-white);
+}
+
+.quantityBtn {
+    width: 28px;
+    height: 32px;
+    background-color: transparent;
+    color: var(--color-coffee);
+    font-size: 20px;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.quantityBtn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.quantityValue {
+    color: var(--color-coffee);
+    font-size: 16px;
+    font-weight: 500;
+    min-width: 20px;
+    text-align: center;
+}
+
+.cartBtn {
+    flex: 1;
+    min-height: 44px;
+    padding: 10px 20px;
+    border-radius: var(--radius-small);
+    background-color: var(--color-coffee);
+    color: var(--color-white);
+    font-size: 14px;
+    font-weight: 700;
+    font-family: inherit;
+    cursor: pointer;
+    transition: background-color 0.2s ease-in-out;
+}
+
+.cartBtn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.cartBtnAdded {
+    background-color: #4C741B;
+}
+
+@media (max-width: 1079px) {
+    .purchase {
+        gap: 12px;
+    }
+
+    .quantity {
+        min-width: 96px;
+    }
+}
+
+@media (max-width: 768px) {
+    .purchase {
+        gap: 8px;
+    }
+
+    .quantity {
+        min-width: 76px;
+        padding: 2px 4px;
+    }
+
+    .quantityBtn {
+        width: 22px;
+        font-size: 18px;
+    }
+
+    .cartBtn {
+        min-height: 40px;
+        padding: 8px 10px;
+        font-size: 12px;
+        gap: 6px;
+    }
+
+    .cartBtn > svg {
+        width: 18px;
+        height: 18px;
+    }
+}

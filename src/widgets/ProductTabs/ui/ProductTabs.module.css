@@ -1,0 +1,126 @@
+.tabsWrapper {
+    background-color: var(--color-white);
+    border: 1px solid var(--color-secondary);
+    border-radius: var(--radius-accent);
+    padding: 12px 28px 20px;
+    margin-top: 60px;
+}
+
+.tabsHeader {
+    display: flex;
+    gap: 28px;
+    border-bottom: 1px solid var(--color-secondary);
+}
+
+.tabBtn {
+    padding: 12px 0;
+    background-color: transparent;
+    color: var(--color-accent);
+    font-family: inherit;
+    font-size: 18px;
+    font-weight: 500;
+    cursor: pointer;
+    border-bottom: 2px solid transparent;
+    margin-bottom: -1px;
+    transition: color 0.2s ease-in-out;
+}
+
+.tabBtn:hover {
+    color: var(--color-coffee);
+}
+
+.tabBtnActive {
+    color: var(--color-black);
+    border-bottom-color: var(--color-black);
+}
+
+.specs {
+    display: flex;
+    flex-direction: column;
+}
+
+.specRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding-block: 16px;
+    border-bottom: 1px solid var(--color-secondary);
+    font-size: 18px;
+}
+
+.specRow:last-child {
+    border-bottom: none;
+}
+
+.specLabel {
+    color: var(--color-accent);
+}
+
+.specValue {
+    color: var(--color-coffee);
+    font-weight: 500;
+    text-align: right;
+}
+
+.description {
+    padding-block: 20px;
+    font-size: 16px;
+    line-height: 1.5;
+    color: var(--color-coffee);
+}
+
+.emptyText {
+    padding-block: 20px;
+    font-size: 16px;
+    color: var(--color-accent);
+}
+
+@media (max-width: 1079px) {
+    .tabsWrapper {
+        padding: 10px 20px 16px;
+        margin-top: 40px;
+    }
+
+    .tabBtn {
+        font-size: 16px;
+    }
+
+    .specRow {
+        font-size: 16px;
+        padding-block: 14px;
+    }
+
+    .description,
+    .emptyText {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 768px) {
+    .tabsWrapper {
+        padding: 8px 14px 12px;
+        margin-top: 20px;
+    }
+
+    .tabsHeader {
+        gap: 18px;
+    }
+
+    .tabBtn {
+        font-size: 14px;
+        padding: 10px 0;
+    }
+
+    .specRow {
+        font-size: 12px;
+        padding-block: 10px;
+        gap: 10px;
+    }
+
+    .description,
+    .emptyText {
+        font-size: 12px;
+        padding-block: 12px;
+    }
+}

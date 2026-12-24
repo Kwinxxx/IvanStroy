@@ -1,0 +1,1 @@
+export { AddToCartControl } from './ui';

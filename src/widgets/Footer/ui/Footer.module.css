@@ -1,4 +1,3 @@
-/* ========== DESKTOP ========== */
 
 .footer {
     max-width: var(--layout-max);
@@ -46,7 +45,6 @@
     text-decoration: underline;
 }
 
-/* ========== LAPTOP ========== */
 
 @media (max-width: 1279px) {
     .footer {
@@ -54,7 +52,6 @@
     }
 }
 
-/* ========== TABLET ========== */
 
 @media (max-width: 1079px) {
     .footer {
@@ -66,7 +63,6 @@
     }
 }
 
-/* ========== MOBILE ========== */
 
 @media (max-width: 767px) {
     .footer {

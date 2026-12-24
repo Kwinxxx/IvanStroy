@@ -1,0 +1,107 @@
+.section {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding-top: 12px;
+    border-top: 1px solid var(--color-secondary);
+}
+
+.sectionHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.variantCard {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 12px;
+    border: 1px solid var(--color-secondary);
+    border-radius: var(--radius-small);
+    background-color: var(--color-secondary-light);
+}
+
+.variantGrid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+}
+
+.variantFooter {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.fileInput {
+    display: none;
+}
+
+.imagesEmpty {
+    font-size: 13px;
+    color: var(--color-accent);
+}
+
+.imagesGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+    gap: 12px;
+}
+
+.imageItem {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 8px;
+    border: 1px solid var(--color-secondary);
+    border-radius: var(--radius-small);
+    background-color: var(--color-white);
+
+    > img {
+        width: 100%;
+        aspect-ratio: 1 / 1;
+        object-fit: contain;
+    }
+}
+
+.mainBadge,
+.newBadge {
+    position: absolute;
+    top: 6px;
+    left: 6px;
+    padding: 2px 8px;
+    border-radius: var(--radius-50);
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.mainBadge {
+    background-color: var(--color-coffee);
+    color: var(--color-white);
+}
+
+.newBadge {
+    background-color: var(--color-secondary);
+    color: var(--color-coffee);
+}
+
+.imageActions {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+@media (max-width: 768px) {
+    .variantGrid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .variantFooter {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}

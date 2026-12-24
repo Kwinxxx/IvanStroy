@@ -1,0 +1,129 @@
+.toolbarRight {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.searchForm {
+    display: flex;
+    gap: 8px;
+
+    .input {
+        width: 220px;
+    }
+}
+
+.tableWrapper {
+    margin-top: 16px;
+    overflow-x: auto;
+    border: 1px solid var(--color-secondary);
+    border-radius: var(--radius-small);
+    background-color: var(--color-white);
+}
+
+.table {
+    width: 100%;
+    min-width: 720px;
+    border-collapse: collapse;
+    font-size: 14px;
+
+    th,
+    td {
+        padding: 12px;
+        text-align: left;
+        vertical-align: middle;
+        border-bottom: 1px solid var(--color-secondary);
+    }
+
+    th {
+        font-size: 12px;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.02em;
+        color: var(--color-accent);
+        white-space: nowrap;
+    }
+
+    tbody tr:last-child td {
+        border-bottom: none;
+    }
+}
+
+.thumb {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+    border: 1px solid var(--color-secondary);
+    border-radius: var(--radius-small);
+    background-color: var(--color-white);
+}
+
+.productName {
+    font-weight: 500;
+    color: var(--color-coffee);
+}
+
+.productSlug {
+    font-size: 12px;
+    color: var(--color-accent);
+}
+
+.price {
+    font-weight: 600;
+    white-space: nowrap;
+    color: var(--color-coffee);
+}
+
+.status {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: var(--radius-50);
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.statusActive {
+    background-color: rgba(54, 36, 25, 0.1);
+    color: var(--color-coffee);
+}
+
+.statusHidden {
+    background-color: rgba(179, 38, 30, 0.1);
+    color: #B3261E;
+}
+
+.rowActions {
+    display: flex;
+    gap: 8px;
+    justify-content: flex-end;
+}
+
+.pagination {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    margin-top: 20px;
+}
+
+.pageInfo {
+    font-size: 14px;
+    color: var(--color-accent);
+}
+
+@media (max-width: 768px) {
+    .toolbarRight {
+        width: 100%;
+    }
+
+    .searchForm {
+        flex: 1;
+
+        .input {
+            width: 100%;
+            font-size: 16px;
+        }
+    }
+}

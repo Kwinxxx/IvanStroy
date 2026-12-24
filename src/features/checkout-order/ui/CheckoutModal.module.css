@@ -1,0 +1,173 @@
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.summary {
+    font-size: 14px;
+    color: var(--color-accent);
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.label {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--color-coffee);
+}
+
+.input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid var(--color-secondary);
+    border-radius: var(--radius-small);
+    background-color: var(--color-white);
+    color: var(--color-coffee);
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s ease-in-out;
+}
+
+.input:focus {
+    border-color: var(--color-coffee);
+}
+
+.input:disabled {
+    opacity: 0.6;
+}
+
+.textarea {
+    resize: vertical;
+    min-height: 96px;
+}
+
+.inputError {
+    border-color: #B3261E;
+}
+
+.fieldError {
+    font-size: 12px;
+    color: #B3261E;
+}
+
+.generalError {
+    padding: 10px 12px;
+    border-radius: var(--radius-small);
+    background-color: rgba(179, 38, 30, 0.08);
+    font-size: 13px;
+    color: #B3261E;
+}
+
+.actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 4px;
+}
+
+.cancelBtn,
+.submitBtn {
+    flex: 1;
+    min-height: 44px;
+    padding: 10px 16px;
+    border-radius: var(--radius-small);
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.cancelBtn {
+    border: 1px solid var(--color-secondary);
+    background-color: var(--color-white);
+    color: var(--color-coffee);
+}
+
+.submitBtn {
+    background-color: var(--color-coffee);
+    color: var(--color-white);
+}
+
+.cancelBtn:disabled,
+.submitBtn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.success {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.successTitle {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--color-coffee);
+}
+
+.successText {
+    font-size: 14px;
+    color: var(--color-accent);
+}
+
+.success > .submitBtn {
+    flex: none;
+    align-self: stretch;
+}
+
+@media (max-width: 768px) {
+    .form {
+        gap: 12px;
+    }
+
+    .actions {
+        flex-direction: column-reverse;
+    }
+
+    .input {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .form {
+        gap: 10px;
+    }
+
+    .summary {
+        font-size: 13px;
+    }
+
+    .label {
+        font-size: 13px;
+    }
+
+    .input {
+        padding: 10px;
+    }
+
+    .textarea {
+        min-height: 80px;
+    }
+
+    .cancelBtn,
+    .submitBtn {
+        width: 100%;
+        min-height: 42px;
+        padding: 10px 12px;
+    }
+
+    .successTitle {
+        font-size: 16px;
+    }
+
+    .successText {
+        font-size: 13px;
+    }
+}

@@ -1,0 +1,50 @@
+.breadcrumbs {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    font-size: 14px;
+}
+
+.crumb {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--color-accent);
+}
+
+.link {
+    color: var(--color-accent);
+    transition: color 0.2s ease-in-out;
+}
+
+.link:hover {
+    color: var(--color-coffee);
+}
+
+.current {
+    color: var(--color-accent);
+}
+
+.crumb > svg {
+    width: 16px;
+    height: 16px;
+    color: var(--color-accent);
+    flex-shrink: 0;
+}
+
+@media (max-width: 768px) {
+    .breadcrumbs {
+        font-size: 12px;
+        gap: 4px;
+    }
+
+    .crumb {
+        gap: 4px;
+    }
+
+    .crumb > svg {
+        width: 14px;
+        height: 14px;
+    }
+}

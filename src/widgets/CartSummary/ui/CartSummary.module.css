@@ -1,0 +1,183 @@
+.summaryColumn {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.summaryCard {
+    background-color: var(--color-white);
+    border: 1px solid var(--color-secondary);
+    border-radius: var(--radius-accent);
+    padding: 24px;
+}
+
+.title {
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--color-coffee);
+    margin-bottom: 16px;
+}
+
+.rows {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    font-size: 14px;
+}
+
+.rowLabel {
+    color: var(--color-accent);
+}
+
+.rowValue {
+    color: var(--color-coffee);
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.divider {
+    height: 1px;
+    background-color: var(--color-secondary);
+    margin-block: 16px;
+}
+
+.totalRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+}
+
+.totalLabel {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--color-coffee);
+}
+
+.totalValue {
+    font-size: 30px;
+    font-weight: 700;
+    color: var(--color-coffee);
+    white-space: nowrap;
+}
+
+.checkoutBtn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    min-height: 48px;
+    margin-top: 18px;
+    padding: 10px 20px;
+    border-radius: var(--radius-small);
+    background-color: var(--color-coffee);
+    color: var(--color-white);
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: opacity 0.2s ease-in-out;
+}
+
+.checkoutBtn:hover {
+    opacity: 0.9;
+}
+
+.deliveryCard {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 16px 20px;
+    background-color: var(--color-white);
+    border: 1px solid var(--color-secondary);
+    border-radius: var(--radius-accent);
+}
+
+.deliveryIcon {
+    display: flex;
+    flex-shrink: 0;
+    color: var(--color-coffee);
+
+    > svg {
+        width: 24px;
+        height: 24px;
+    }
+}
+
+.deliveryInfo {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+}
+
+.deliveryTitle {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--color-coffee);
+}
+
+.deliveryText {
+    font-size: 14px;
+    color: var(--color-accent);
+}
+
+@media (max-width: 1079px) {
+    .summaryColumn {
+        width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .summaryCard {
+        padding: 16px;
+    }
+
+    .title {
+        font-size: 20px;
+        margin-bottom: 12px;
+    }
+
+    .row {
+        font-size: 12px;
+    }
+
+    .totalLabel {
+        font-size: 16px;
+    }
+
+    .totalValue {
+        font-size: 22px;
+    }
+
+    .checkoutBtn {
+        min-height: 44px;
+        font-size: 14px;
+        margin-top: 14px;
+    }
+
+    .deliveryCard {
+        padding: 12px 14px;
+    }
+
+    .deliveryTitle {
+        font-size: 14px;
+    }
+
+    .deliveryText {
+        font-size: 12px;
+    }
+
+    .deliveryIcon > svg {
+        width: 20px;
+        height: 20px;
+    }
+}
